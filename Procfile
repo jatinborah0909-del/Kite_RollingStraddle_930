@@ -1,0 +1,1 @@
+worker: python kite_RollStrad_930.py
